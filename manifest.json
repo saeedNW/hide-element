@@ -1,0 +1,17 @@
+{
+	"manifest_version": 3,
+	"name": "Hide Element (Right-click)",
+	"version": "1.3.0",
+	"description": "Right-click any element to hide it (temporary). Includes Jira board fallback.",
+	"permissions": ["contextMenus", "activeTab", "scripting", "storage"],
+	"host_permissions": ["<all_urls>"],
+	"background": { "service_worker": "background.js" },
+	"content_scripts": [
+		{
+			"matches": ["<all_urls>"],
+			"js": ["content.js"],
+			"run_at": "document_start",
+			"all_frames": true
+		}
+	]
+}
