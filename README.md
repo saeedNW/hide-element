@@ -1,3 +1,5 @@
+![Hide Element banner](assets/banner.svg)
+
 # Hide Element (Right-click)
 
 Browser extension that lets you hide any DOM element with one right-click. It also ships with a Jira-specific enhancement that adds a “Hide this card” option inside Jira’s own card context menu, plus persistence so hidden Jira cards stay hidden across reloads for the active board/session.
